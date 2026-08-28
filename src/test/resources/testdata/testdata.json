@@ -1,0 +1,22 @@
+{
+  "validLogin": [
+    {
+      "username": "Admin",
+      "password": "admin123"
+    }
+  ],
+  "invalidLogin": [
+    {
+      "username": "invalidUser",
+      "password": "invalidPassword"
+    }
+  ],
+  "employeeData": [
+    {
+      "knownEmployee": "Amelia Brown",
+      "newEmployeeFirstName": "John",
+      "newEmployeeLastName": "Doe",
+      "invalidEmployee": "NonExistingEmployee999"
+    }
+  ]
+}
